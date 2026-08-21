@@ -1,0 +1,12 @@
+.home {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+.home-search {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 0;
+}
